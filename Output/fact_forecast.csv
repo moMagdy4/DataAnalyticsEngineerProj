@@ -1,0 +1,34 @@
+﻿forecast_id,country_region,brand,forecast_amount,year
+1,China,A. Datum,201487,2009
+2,China,Adventure Works,399490,2009
+3,China,Contoso,1173308,2009
+4,China,Fabrikam,790074,2009
+5,China,Litware,437443,2009
+6,China,Northwind Traders,125153,2009
+7,China,Proseware,567070,2009
+8,China,Southridge Video,161494,2009
+9,China,Tailspin Toys,58013,2009
+10,China,The Phone Company,192708,2009
+11,China,Wide World Importers,287140,2009
+12,Germany,A. Datum,163113,2009
+13,Germany,Adventure Works,358333,2009
+14,Germany,Contoso,648264,2009
+15,Germany,Fabrikam,901946,2009
+16,Germany,Litware,465830,2009
+17,Germany,Northwind Traders,112925,2009
+18,Germany,Proseware,340014,2009
+19,Germany,Southridge Video,176339,2009
+20,Germany,Tailspin Toys,171986,2009
+21,Germany,The Phone Company,130420,2009
+22,Germany,Wide World Importers,162140,2009
+23,United States,A. Datum,1413184,2009
+24,United States,Adventure Works,4227349,2009
+25,United States,Contoso,5306331,2009
+26,United States,Fabrikam,6975799,2009
+27,United States,Litware,3380755,2009
+28,United States,Northwind Traders,673840,2009
+29,United States,Proseware,2285575,2009
+30,United States,Southridge Video,1305722,2009
+31,United States,Tailspin Toys,370525,2009
+32,United States,The Phone Company,1910593,2009
+33,United States,Wide World Importers,3130149,2009
